@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer components {
+  .Container {
+    @apply py-6 md:py-8 lg:py-16 2xl:py-[100px] px-4 md:px-8 lg:px-[150px] 2xl:px-[200px] max-w-[1920px] mx-auto;
+  }
+
+  .section-title {
+    @apply text-4xl font-bold text-center mb-8;
+  }
+  .card {
+    @apply p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+
+  .subscribe-input {
+    @apply bg-[#C4EE18] text-[#19324D] px-4 py-2 my-1 mr-1 font-semibold rounded-tl-[8px] rounded-tr-[2px] rounded-br-[2px] rounded-bl-[2px];
+  }
+
+  /*contact section label */
+  .contact-input {
+    @apply w-full mt-2 px-4 py-3 border border-gray-300 rounded-md outline-none focus:border-lime-400;
+  }
+  .contact-label {
+    @apply text-gray-700 text-sm font-medium;
+  }
+}
+
+@theme {
+  --color-primary: #c4ee18;
+  --color-secondary: #19324d;
+}
+
+:root {
+  font-family: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  /* line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
